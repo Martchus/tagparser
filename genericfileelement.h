@@ -41,7 +41,7 @@ template <typename ImplementationType> class FileElementTraits {};
  * \remarks This template class is intended to be subclassed using
  *          with the "Curiously recurring template pattern".
  */
-template <class ImplementationType> class TAG_PARSER_EXPORT GenericFileElement {
+template <class ImplementationType> class GenericFileElement {
     friend class FileElementTraits<ImplementationType>;
 
 public:

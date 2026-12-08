@@ -19,7 +19,7 @@ namespace TagParser {
  * \tparam TrackType Specifies the class which is used to deal with the track of the file.
  * \tparam ElementType Specifies the class which is used to deal with the elements the file consists of.
  */
-template <class FileInfoType, class TagType, class TrackType, class ElementType> class TAG_PARSER_EXPORT GenericContainer : public AbstractContainer {
+template <class FileInfoType, class TagType, class TrackType, class ElementType> class GenericContainer : public AbstractContainer {
     friend FileInfoType;
 
 public:
