@@ -3,9 +3,8 @@
 
 #include "./global.h"
 
+#include <algorithm>
 #include <string>
-
-#include <iostream>
 
 namespace TagParser {
 
